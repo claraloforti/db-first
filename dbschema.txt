@@ -1,0 +1,15 @@
+Schema tabella per app di gestione auto usate di un concessionario
+
+Nome tabella: CARS [lista delle auto usate presenti in concessionaria]
+
+ID                -- BIGINT           -- UNIQUE, AUTO_INCREMENT, NOTNULL    - PRIMARY KEY
+MARCA             -- VARCHAR(100)     -- NOTNULL
+MODELLO           -- VARCHAR(100)     -- NOTNULL
+ANNO_IMMATR       -- YEAR             -- NOTNULL
+TARGA             -- CHAR(7)          -- UNIQUE, NOTNULL
+KM                -- INT              -- NOTNULL   
+COLOR             -- VARCHAR(20)      -- NULL
+CONDIZIONI        -- VARCHAR(250)     -- NOTNULL
+PREZZO            -- INT              -- NOTNULL
+ALIMENTAZIONE     -- VARCHAR(20)      -- NOTNULL
+NOTE              -- TEXT             -- NULL
